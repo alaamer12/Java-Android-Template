@@ -1,0 +1,40 @@
+# Built binaries and outputs
+dist/
+build/
+.gradle/
+app/build/
+.kotlin/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+.gradletasknamecache
+
+# Local configuration file (sdk.dir, etc.)
+local.properties
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+
+# Keystore files
+*.jks
+*.keystore
+
+# Android Profiling
+*.hprof
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
